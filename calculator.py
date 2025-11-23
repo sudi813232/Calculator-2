@@ -19,8 +19,17 @@ def divide(num1,num2):
      return num1 / num2 
 
 # Function to average two numbers 
-def avg(num1,num2):
-     return (num1 + num2)/2  
+def avg(num1, num2):
+     print("Average from bugfix-avg branch (integer division)")
+     return (num1 + num2) // 2   # integer division
+def avg(num1, num2):
+     print("Average from feature-modulus branch")
+     return (num1 + num2) / 2
+
+
+
+def modulus(num1, num2):
+     return (num1 % num2 )
 
 #Step-2: user input 
 print("Please select a operation:\n " \
